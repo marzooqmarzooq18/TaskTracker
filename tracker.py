@@ -19,7 +19,7 @@ def delete_task(index):
 
 def mark_task_complete(index):
     if 0 < index <= len(tasks):
-        print(f"Task completed: {tasks[index - 1]}")
+        print(f"Task removed: {removed}")
     else:
         print("Invalid task index")
 
