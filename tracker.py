@@ -17,6 +17,7 @@ def delete_task(index):
     else:
         print("Invalid task index")
 
+
 if __name__ == "__main__":
     add_task("Finish Git practice")
     view_tasks()
