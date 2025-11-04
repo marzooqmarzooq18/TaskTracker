@@ -13,7 +13,7 @@ def view_tasks():
 def delete_task(index):
     if 0 < index <= len(tasks):
         removed = tasks.pop(index - 1)
-        print(f"Deleted: {removed}")
+        print(f"Deleted task: {removed}")
     else:
         print("Invalid task index")
 
