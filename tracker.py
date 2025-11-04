@@ -10,13 +10,6 @@ def view_tasks():
         status = "✔" if t["done"] else "✗"
         print(f"{i}. [{status}] {t['text']}")
 
-def delete_task(index):
-    if 0 < index <= len(tasks):
-        removed = tasks.pop(index - 1)
-        print(f"Deleted: {removed}")
-    else:
-        print("Invalid task index")
-
 def mark_task_complete(index):
     if 0 < index <= len(tasks):
         print(f"Task removed: {removed}")
