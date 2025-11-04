@@ -13,17 +13,9 @@ def view_tasks():
 def delete_task(index):
     if 0 < index <= len(tasks):
         removed = tasks.pop(index - 1)
-        print(f"Deleted task: {removed}")
+        print(f"Deleted: {removed}")
     else:
         print("Invalid task index")
-
-def mark_task_complete(index):
-    if 0 < index <= len(tasks):
-        print(f"Task removed: {removed}")
-    else:
-        print("Invalid task index")
-
-
 
 if __name__ == "__main__":
     add_task("Finish Git practice")
